@@ -1,0 +1,23 @@
+{
+    "modelo": "Random Forest Classifier",
+    "autor": "Grupo Proyecto ML",
+    "fecha": "2023-11-27",
+    "metricas_test": {
+        "accuracy": 0.846,
+        "roc_auc": 0.826,
+        "recall": 0.571
+    },
+    "columnas_requeridas": [
+        "age_at_heart_attack",
+        "pericardial_effusion",
+        "fractional_shortening",
+        "epss",
+        "lvdd",
+        "wall_motion_score",
+        "wall_motion_index"
+    ],
+    "descripcion_target": {
+        "0": "Fallece antes de 1 año",
+        "1": "Sobrevive más de 1 año"
+    }
+}
